@@ -106,7 +106,7 @@ $RECYCLE.BIN/
 # Server (Node.js/Python)
 server/node_modules/
 server/.env
-server/.env.*
+server/.env.local
 server/env/
 server/venv/
 server/.venv/
