@@ -15,9 +15,9 @@ class AuthState {
 }
 
 class AuthNotifier extends StateNotifier<AuthState> {
-  AuthNotifier() : super(const AuthState()) { _init(); }
+  AuthNotifier() : super(const AuthState()) { init(); }
 
-  Future<void> _init() async {
+  Future<void> init() async {
     final token = Hive.box('auth').get('access_token');
     if (token == null) { state = state.copyWith(status: AuthStatus.unauthed); return; }
     try {

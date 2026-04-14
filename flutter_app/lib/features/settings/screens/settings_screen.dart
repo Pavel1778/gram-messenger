@@ -98,7 +98,7 @@ class SettingsScreen extends ConsumerWidget {
               onPressed: () async {
                 Navigator.pop(context);
                 await ApiClient.instance.updateProfile(name: nCtrl.text.trim(), bio: bCtrl.text.trim());
-                await ref.read(authProvider.notifier)._init();
+                await ref.read(authProvider.notifier).init();
               },
               style: ElevatedButton.styleFrom(backgroundColor: AppColors.darkAccent),
               child: const Text('Сохранить', style: TextStyle(color: Colors.white)))),
