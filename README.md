@@ -1,16 +1,5 @@
 # Gram Messenger — готовый проект
 
-## Credentials вшиты:
-- Redis: good-llama-98003.upstash.io (Upstash)
-- Cloudinary API Key: 429194937948538
-- Cloudinary API Secret: tgRcjEXCcA1PJu2yoI4F7gJ4Q7I
-- JWT и прочие секреты сгенерированы
-
-## ⚠️ Нужно добавить одно значение
-В render.yaml строка:
-  CLOUDINARY_CLOUD_NAME: dxxxxxxxxxx
-Замени dxxxxxxxxxx на реальный Cloud Name с cloudinary.com Dashboard
-
 ## Деплой — 3 шага
 
 ### Шаг 1: Залить на GitHub
