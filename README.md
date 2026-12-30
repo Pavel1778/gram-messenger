@@ -42,3 +42,14 @@ const String kBaseUrl = 'https://gram-server.onrender.com';
 на реальный URL твоего сервиса с Render.
 
 Затем пересобери APK.
+
+## Быстрый старт
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Структура
+
+`flutter_app/`, `server/`
